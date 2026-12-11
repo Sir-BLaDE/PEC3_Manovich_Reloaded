@@ -7,3 +7,7 @@ Desktop.ini
 *.tmp
 *.bak
 *~
+
+# Artefactos de build (PDF/HTML intermedio)
+_readme_build.html
+_build/

@@ -96,32 +96,40 @@ Mis dos casos (creación IA + mercado NFT) cubren las dos dimensiones que faltab
 
 > Según la guía de la Biblioteca ("¿Cómo citar la IA en los trabajos?"), se cita el uso de IA en: selección del tema, apoyo a la documentación (datos, citas, recursos) y supervisión de redacción. Los ejemplos y la argumentación personal (experiencia previa en Dreamcast/arcade/VR) son propios.
 
-- OpenAI. (2026). *ChatGPT* (modelo gpt-5.x) [Herramienta de IA conversacional]. Usada para: selección y contrastes de casos de hibridación, estructura del ensayo y revisión de citación.
-- *(Amplía aquí tus prompts/consultas concretas y qué aportación fue tuya vs. de la IA.)*
+- OpenCode (2026). *Agente de IA para redacción y gestión del repositorio* (modelo Qwen4, proveedor ollama). Usado para: contraste y selección de casos de hibridación, estructura del ensayo, redacción a partir de las respuestas del autor y elaboración del diagrama SVG (figura 1).
+- Google (2026). *Gemini · Nano Banana* [generación de imágenes]. Usado para: intento de ilustraciones IA (miniaturas de YouTube y anuncios); al agotarse la cuota gratuita se sustituyó por el diagrama SVG y por reproducciones reales (Wikimedia Commons y Art Blocks).
+- Aportación propia: experiencias previas (Dreamcast, salones recreativos, VR), metáforas personales (notaría/escritura, entrada numerada/concierto, estufas a tope) y elección final de los casos.
 
 ## 6. Referencias
 
-- Manovich, L. (2001). *El lenguaje de los nuevos medios de comunicación*.paidos-booklets.
-- Manovich, L. (2013). *El software toma el mando* (Software Takes Command).
+- Manovich, L. (2001). *El lenguaje de los nuevos medios de comunicación en la era digital* (The Language of New Media). Barcelona: Paidós.
+- Manovich, L. (2013). *El software toma el mando* (Software Takes Command). Barcelona: Paidós.
+- O'Neil, C. (2021). *Atlas of AI*. Barcelona: Paidós. — literatura complementaria.
 - Haltel, R. & Sander, J. (s.f.). *Linux History*. https://www.cs.cmu.edu/~awb/linux.history.html
-- MarkDown en español. https://markdown.es
-- Typora. https://typora.io · StackEdit. https://stackedit.io
-- Xataka / Awwwards / Submarine Channel / ArtFutura (enlaces de inspiración y multimedia a enrich within el repo).
-- Beeple, M. (2021). *The Everydays*. Christie's. https://www.christies.com
-- Art Blocks. https://www.artblocks.io · Hobbs, T. (s.f.). *Fidenza*.
-- Manovich, L. (2023?). *AI Superstructures* / *Atlas of AI* (O'Neil) — literatura complementaria.
+- MarkDown en español. https://markdown.es · Typora. https://typora.io · StackEdit. https://stackedit.io
+- Xataka / Awwwards / Submarine Channel / ArtFutura: enlaces de inspiración y multimedia que enriquecen el repo.
+- Beeple, M. (2021). *The Everydays: The First 5000 Days*. Christie's. https://www.christies.com
+- Hobbs, T. (s.f.). *Fidenza* — Art Blocks. https://www.artblocks.io/project/78
 - Guía de la Biblioteca UPM: ¿Cómo citar la IA en los trabajos?
 
 ---
 
 ## 7. Recursos multimedia (carpeta `media/`)
 
-- [ ] Captura del prompt Midjourney + imagen del caso IA (con licencia CC).
-- [ ] GIF/embed del drop de Beeple y de Art Blocks (Fidenza render).
-- [ ] Enlaces a vídeos de Refik Anadol y a talks de Awwwards/Submarine Channel.
-- [ ] Diagrama: "hibridación creación ↔ mercado" (IA → NFT).
+![Figura 1. Diagrama de hibridación: Caso 1 (IA generativa — software que CREA) ↔ Caso 2 (NFTs — software que CIRCULA y AUTENTICA)](media/diagram-hibridacion.svg)
 
-> Coloca los archivos en `media/` y enlázalos desde este readme con rutas relativas (`media/archivo.png`).
+![Figura 2. Beeple, *Everydays: The First 5000 Days*, subastado en Christie's en 2021 (Wikimedia Commons)](media/beeple-everydays.jpg)
+
+![Figura 3. Render de *Fidenza* de Tyler Hobbs, obra algorítmica de Art Blocks (artblocks.io)](media/fidenza-render.png)
+
+![Figura 4. Identidad visual de Art Blocks (banner de artblocks.io)](media/ab-logo.png)
+
+- [x] Diagrama "hibridación creación ↔ mercado" (IA → NFT): SVG propio (figura 1).
+- [x] Imágenes de los casos: Beeple/*Everydays* (figura 2) y render de *Fidenza* + banner de Art Blocks (figuras 3-4).
+- [ ] Captura del prompt Midjourney y miniatura IA "en llamas": modelo de imagen Gemini con cuota agotada (reintento ~21 h).
+- [ ] Enlaces a vídeos de Refik Anadol y a talks de Awwwards/Submarine Channel: pendientes de añadir al repo.
+
+> Licencias de las imágenes: figura 1 (CC BY-NC-SA 4.0, elaboración propia); figuras 2-4 (Wikimedia Commons y artblocks.io, créditos a sus autores).
 
 ---
 

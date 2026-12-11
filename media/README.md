@@ -1,12 +1,10 @@
 # Recursos multimedia del ensayo (PEC3 · Manovich Reloaded)
 
-| Archivo | Descripción | Origen |
+| Archivo | Descripción | Autoría |
 |---|---|---|
-| `diagram-hibridacion.svg` | Figura 1: diagrama "hibridación creación ↔ mercado" (Caso 1 IA generativa ↔ Caso 2 NFTs) | Elaboración propia (SVG a mano) |
-| `beeple-everydays.jpg` | Figura 2: Beeple, *Everydays: The First 5000 Days* (Christie's 2021) | Wikimedia Commons |
-| `fidenza-render.png` | Figura 3: render de *Fidenza* de Tyler Hobbs (Art Blocks) | artblocks.io |
-| `ab-logo.png` | Figura 4: banner de identidad de Art Blocks | artblocks.io |
+| `diagram-hibridacion.svg` | Figura 1: diagrama de hibridación, caso 1 (IA generativa) frente a caso 2 (NFT) | Elaboración propia, CC BY-NC-SA 4.0 |
+| `beeple-everydays.jpg` | Figura 2: Beeple, *Everydays: The First 5000 Days* (Christie's, 2021) | © Mike Winkelmann (Beeple) |
+| `fidenza-render.jpg` | Figura 3: una salida de *Fidenza*, de Tyler Hobbs (Art Blocks) | © Tyler Hobbs |
+| `ab-logo.jpg` | Figura 4: identidad visual de Art Blocks | © Art Blocks |
 
-Pendiente (cuota de generación de IA agotada, reintento ~21 h):
-- Captura del prompt Midjourney + imagen del caso IA.
-- Miniatura IA "en llamas" y anuncio "cama en bosque nevado" (ejemplos del Caso 1).
+Las figuras 2 a 4 se reproducen como cita, con fines docentes (art. 32 de la Ley de Propiedad Intelectual), y no están cubiertas por la licencia CC del repositorio.

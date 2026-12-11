@@ -23,7 +23,6 @@
   <!-- Arrow between boxes -->
   <path d="M 700 470 L 880 470" stroke="url(#arrow)" stroke-width="14" stroke-linecap="round" filter="url(#glow)"/>
   <path d="M 880 470 l -34 -18 l 0 36 z" fill="#e879f9"/>
-  <text x="790" y="440" text-anchor="middle" fill="#fbbf24" font-size="22" font-weight="700">creación ↔ circulación</text>
 
   <!-- LEFT BOX: Caso 1 -->
   <rect x="60" y="180" width="640" height="560" rx="24" fill="#0f172a" stroke="#22d3ee" stroke-width="3"/>
@@ -44,13 +43,13 @@
   <text x="120" y="470" fill="#cbd5e1" font-size="20">• Midjourney · Stable Diffusion · DALL·E</text>
   <text x="120" y="510" fill="#cbd5e1" font-size="20">• Miniaturas de YouTube, anuncios de TikTok</text>
   <text x="120" y="550" fill="#cbd5e1" font-size="20">• Refik Anadol · prompts virales</text>
-  <text x="120" y="610" fill="#94a3b8" font-size="18" font-style="italic">Autoría repartida: prompt (la orden) · modelo (el plato) · dataset (la despensa)</text>
-  <text x="120" y="660" fill="#fbbf24" font-size="18" font-weight="600">El software deja de mandar y pasa a crear.</text>
+  <text x="120" y="610" fill="#94a3b8" font-size="16" font-style="italic">Autoría repartida: prompt (el pedido) · modelo (el plato) · dataset (la despensa)</text>
+  <text x="120" y="660" fill="#fbbf24" font-size="18" font-weight="600">El software también crea.</text>
 
   <!-- RIGHT BOX: Caso 2 -->
   <rect x="900" y="180" width="640" height="560" rx="24" fill="#0f172a" stroke="#e879f9" stroke-width="3"/>
   <rect x="900" y="180" width="640" height="8" rx="4" fill="#e879f9"/>
-  <text x="1220" y="240" text-anchor="middle" fill="#e879f9" font-size="30" font-weight="800">CASO 2 — NFTs</text>
+  <text x="1220" y="240" text-anchor="middle" fill="#e879f9" font-size="30" font-weight="800">CASO 2 — NFT</text>
   <text x="1220" y="278" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="700">Software que CIRCULA y AUTENTICA</text>
 
   <!-- painting + notary seal icon -->
@@ -58,12 +57,12 @@
   <rect x="980" y="338" width="120" height="56" rx="4" fill="#a21caf" opacity="0.35"/>
   <text x="1040" y="372" text-anchor="middle" fill="#f0abfc" font-size="15">obra (JPG)</text>
   <circle cx="1140" cy="365" r="30" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
-  <text x="1140" y="362" text-anchor="middle" fill="#fbbf24" font-size="13">selo</text>
+  <text x="1140" y="362" text-anchor="middle" fill="#fbbf24" font-size="13">sello</text>
   <text x="1140" y="380" text-anchor="middle" fill="#fbbf24" font-size="13">notarial</text>
   <text x="1290" y="352" fill="#94a3b8" font-size="16">smart contract</text>
   <text x="1290" y="382" fill="#e2e8f0" font-size="16" font-style="italic">= escritura + registro</text>
 
-  <text x="960" y="470" fill="#cbd5e1" font-size="20">• Beeple · The Everydays (69,3 M$)</text>
+  <text x="960" y="470" fill="#cbd5e1" font-size="20">• Beeple · Everydays (69,3 M$)</text>
   <text x="960" y="510" fill="#cbd5e1" font-size="20">• Art Blocks · Fidenza (código = pincel)</text>
   <text x="960" y="550" fill="#cbd5e1" font-size="20">• OpenSea · SuperRare · drops</text>
   <text x="960" y="610" fill="#94a3b8" font-size="18" font-style="italic">Token = entrada numerada · obra = el concierto</text>
@@ -71,4 +70,5 @@
 
   <!-- Footer -->
   <text x="800" y="850" text-anchor="middle" fill="#64748b" font-size="16">Luis Eduardo Penit Velasco · Grado en Multimedia (UOC) · CC BY-NC-SA 4.0 · 2026</text>
+  <g fill="#fbbf24" font-size="20" font-weight="700" text-anchor="middle"><text x="800" y="380">creación</text><text x="800" y="408">↔</text><text x="800" y="436">circulación</text></g>
 </svg>

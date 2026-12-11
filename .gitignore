@@ -11,3 +11,6 @@ Desktop.ini
 # Artefactos de build (PDF/HTML intermedio)
 _readme_build.html
 _build/
+
+# Previsualizaciones locales
+_preview*.html

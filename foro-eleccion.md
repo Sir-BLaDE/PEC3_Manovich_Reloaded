@@ -1,19 +1,19 @@
-# Mensaje para el FORO de elección de casos de hibridación
-# (Publicar en los primeros 15 días desde el comienzo del Reto-Actividad)
+# Mensaje para el foro de elección de casos de hibridación
 
-## Asunto: PEC3 Manovich Reloaded — Elección de casos de hibridación
+**Asunto:** PEC3 – Elección de casos de hibridación
 
-Hola a todos/as:
+Hola a todos:
 
-Mis dos casos de hibridación del software (no citados en los libros de Manovich) son:
+Os cuento los dos casos que he elegido para la PEC3.
 
-**Caso 1 — IA generativa (Midjourney / Stable Diffusion / DALL·E):**
-El software pasa de *ejecutar/representar* a *crear*: inventa imágenes píxel a píxel desde un prompt. El prompt es a la vez lenguaje humano y código, y la autoría queda **repartida** (la orden → el plato → la despensa: tú, el modelo y el dataset). Ejemplos cotidianos: miniaturas de YouTube hiperexpresivas y anuncios imposible ("una cama flotando en medio de un bosque nevado"). Hibridación: *creación humana ↔ algoritmo*, con la nube como taller nuevo (pesos abiertos ≈ papel de Linux/GitHub).
+**1. IA generativa de imágenes (Midjourney, Stable Diffusion, DALL·E).** Aquí el software ya no se limita a editar o representar: genera imágenes nuevas a partir de una descripción en texto. Lo que me interesa es que el *prompt* funciona a la vez como lenguaje natural y como instrucción para la máquina. Además, la autoría queda repartida entre quien escribe la petición, el modelo y los datos con los que se entrenó. Se ve a diario en miniaturas de YouTube o en anuncios con escenas imposibles. La hibridación está entre la creación humana y el algoritmo.
 
-**Caso 2 — NFTs y arte on-chain (Beeple, Art Blocks):**
-El software se apropia del *mercado* y la *autenticidad*: un NFT es como **una escritura notarial con un número de serie que apunta a un cuadro en la galería** (una notaría y una caja registradora cosidas en el propio marco). Beeple y *Everydays* (Christie's, 69,3 M$) fueron el golpe en la mesa; *Fidenza* de Tyler Hobbs confirma que **"aquí el código no es solo el notario, es el pincel"**. Hibridación: *circulación y valor ↔ código*, con cultura participativa (DAOs, IPFS) y una dimensión ecológica (PoS = apagar las estufas enchufadas a tope).
+**2. NFT y arte generativo *on-chain* (Beeple, Art Blocks).** En este caso el software entra en el terreno del mercado y de la autenticidad. Un NFT funciona como un certificado de propiedad registrado en la *blockchain* que apunta a una obra. La venta de *Everydays* de Beeple en Christie's (69,3 millones de dólares, 2021) lo hizo visible para todo el mundo. Con *Fidenza* de Tyler Hobbs el código ya no solo certifica la obra, sino que también la genera. La hibridación está entre el código y la circulación y el valor del arte. También quiero tocar el impacto ambiental y el paso de Ethereum a *proof of stake*.
 
-Los dos casos son **diferentes entre sí** (creación ↔ circulación) y **ajenos a mis PEC anteriores** (Dreamcast, salones recreativos, VR), por lo que no solapan dos casos similares ni mi propia línea previa.
+Creo que son casos bastante distintos entre sí (uno va de creación y el otro de circulación) y no se solapan con lo que trabajé en las PEC anteriores (Dreamcast, salones recreativos y realidad virtual).
 
-Publicaré el ensayo (~500 palabras por caso) en MarkDown en el repo
-`PEC3_Manovich_Reloaded` con licencia CC BY-NC-SA. ¡Comentarios bienvenidos!
+El ensayo (unas 500 palabras por caso) está en Markdown en el repositorio https://github.com/Sir-BLaDE/PEC3_Manovich_Reloaded, con licencia CC BY-NC-SA.
+
+¡Cualquier comentario es bienvenido!
+
+Luis

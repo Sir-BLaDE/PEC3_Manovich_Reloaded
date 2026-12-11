@@ -12,7 +12,7 @@
 |---|---|
 | Autor/a | Luis Eduardo Penit Velasco |
 | Cuenta / usuario GitHub | [Sir-BLaDE](https://github.com/Sir-BLaDE) |
-| Titulación | Grado en Ingeniería Multimedia (UPM) |
+| Titulación | Grado en Multimedia (UOC) |
 | Curso académico | 2026-2027 |
 | Fecha de entrega | 11/12/2026 |
 | Licencia | [CC BY-NC-SA 4.0](LICENSE.md) — cultura compartida / crowdsourcing |

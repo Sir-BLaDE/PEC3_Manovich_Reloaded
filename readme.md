@@ -2,7 +2,7 @@
 
 > **Curso:** Multimedia e interacción / Historia y teoría de los medios (MGEA)
 > **Reto:** Individual · Dedicación estimada: 25 h
-> **Repositorio:** `PEC3_Manovich_Reloaded` · [Enlace al repo en GitHub](https://github.com/TU-USUARIO/PEC3_Manovich_Reloaded)
+> **Repositorio:** `PEC3_Manovich_Reloaded` · [Enlace al repo en GitHub](https://github.com/Sir-BLaDE/PEC3_Manovich_Reloaded)
 
 ---
 
@@ -10,14 +10,12 @@
 
 | Campo | Valor |
 |---|---|
-| Autor/a | **[Nombre y apellidos]** |
-| Cuenta / usuario GitHub | **[tu-usuario]** |
-| Titulación | **[Grado/Máster]** |
-| Curso académico | **2026-2027** |
-| Fecha de entrega | **[dd/mm/2026]** |
+| Autor/a | Luis Eduardo Penit Velasco |
+| Cuenta / usuario GitHub | [Sir-BLaDE](https://github.com/Sir-BLaDE) |
+| Titulación | Grado en Ingeniería Multimedia (UPM) |
+| Curso académico | 2026-2027 |
+| Fecha de entrega | 11/12/2026 |
 | Licencia | [CC BY-NC-SA 4.0](LICENSE.md) — cultura compartida / crowdsourcing |
-
-> ✏️ Rellena la tabla de autoría y sustituye `[tu-usuario]` por tu repositorio real antes de la entrega.
 
 ---
 

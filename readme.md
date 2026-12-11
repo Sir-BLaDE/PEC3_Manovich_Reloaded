@@ -93,7 +93,9 @@ Midjourney, Stable Diffusion y DALL·E son programas de inteligencia artificial 
 
 ### 3.2 La hibridación de andar por casa: miniaturas y anuncios
 
-Esto ya forma parte del día a día. Muchas miniaturas de YouTube y portadas de pódcast llevan imágenes exageradas: alguien gritando delante de un ordenador en llamas, o un personaje de videojuego en una situación absurda que no existe en el juego. El creador pide la escena por texto y consigue llamar la atención sin montar un decorado ni hacer una sesión de fotos. Pasa lo mismo con los anuncios de Instagram o TikTok de cremas, colchones o cursos, que muestran escenas imposibles (una cama flotando en medio de un bosque nevado) para que dejes de hacer *scroll*. Comparados con las esculturas de datos de Refik Anadol, son usos muy poco sofisticados, pero son los más extendidos. El software se ha convertido en el taller creativo de la cultura cotidiana.
+Esto ya forma parte del día a día. Muchas miniaturas de YouTube y portadas de pódcast llevan imágenes exageradas: alguien gritando delante de un ordenador en llamas, o un personaje de videojuego en una situación absurda que no existe en el juego. El creador pide la escena por texto y consigue llamar la atención sin montar un decorado ni hacer una sesión de fotos. Pasa lo mismo con los anuncios de Instagram o TikTok de cremas, colchones o cursos, que muestran escenas imposibles (una cama flotando en medio de un bosque nevado) para que dejes de hacer *scroll*. Para comprobarlo, le pedí a Gemini justo ese anuncio (figura 1). En unos segundos tenía una imagen con aspecto de campaña publicitaria, sin decorado, sin fotógrafo y sin cama. Comparados con las esculturas de datos de Refik Anadol, son usos muy poco sofisticados, pero son los más extendidos. El software se ha convertido en el taller creativo de la cultura cotidiana.
+
+![Figura 1. Imagen generada con Gemini a partir del prompt «una cama flotando en medio de un bosque nevado, estilo anuncio publicitario». Captura propia.](media/captura-prompt-ia.jpg)
 
 ### 3.3 Autoría: el pedido, el plato y la despensa
 
@@ -145,8 +147,8 @@ Con mis dos casos intento cubrir las dos preguntas que quedan abiertas cuando el
 
 > Siguiendo la guía de la Biblioteca de la UOC *¿Cómo citar la IA en los trabajos?*, declaro el uso de la IA en la selección del tema, en el apoyo a la documentación y en la supervisión de la redacción. Los ejemplos, las metáforas y la argumentación personal son míos.
 
-- OpenCode (2026). *Agente de IA para la redacción y la gestión del repositorio* (modelo Qwen4, a través de Ollama). Usado para: contrastar y seleccionar los casos de hibridación, estructurar el ensayo, redactar un primer borrador a partir de mis respuestas y elaborar el diagrama SVG (figura 1).
-- Google (2026). *Gemini (Nano Banana)* [generación de imágenes]. Usado para: intentar generar ilustraciones de los ejemplos del caso 1. Al agotarse la cuota gratuita, se sustituyeron por el diagrama SVG y por reproducciones de obras reales.
+- OpenCode (2026). *Agente de IA para la redacción y la gestión del repositorio* (modelo Qwen4, a través de Ollama). Usado para: contrastar y seleccionar los casos de hibridación, estructurar el ensayo, redactar un primer borrador a partir de mis respuestas y elaborar el diagrama SVG (figura 2).
+- Google (2026). *Gemini (Nano Banana)* [generación de imágenes]. Usado para: generar, a partir de mi propio *prompt*, la imagen del anuncio de la cama en el bosque nevado (figura 1, captura propia).
 - Anthropic (2026). *Claude* (modelo Claude Opus 5.5) [asistente de IA]. Usado para: reescribir la versión final del ensayo y del mensaje del foro a partir del borrador anterior y de mis respuestas (redacción, registro y erratas), corregir y verificar las referencias y los capítulos citados de Manovich (cotejados con la edición original en inglés, de acceso abierto), ampliar el marco teórico, ajustar los diagramas y generar el PDF de entrega.
 - Aportación propia: experiencias previas (Dreamcast, salones recreativos, realidad virtual), metáforas (la escritura notarial, la entrada numerada y el concierto, las estufas) y elección final de los casos.
 - Inspiración de compañeros: el índice, el esquema en Mermaid y la tabla de remediación frente a hibridación se inspiran en los repositorios de [victorredho](https://github.com/victorredho/PEC3_Manovich_Reloaded), [malcabaut](https://github.com/malcabaut/PEC3_Manovich_Reloaded) y [fepesg](https://github.com/fepesg/PEC3_Manovich_Reloaded). Los casos, los argumentos y los textos son propios.
@@ -170,15 +172,15 @@ Con mis dos casos intento cubrir las dos preguntas que quedan abiertas cuando el
 
 ## 8. Recursos multimedia (carpeta `media/`)
 
-![Figura 1. Diagrama de hibridación: el caso 1 (IA generativa, el software que crea) frente al caso 2 (NFT, el software que autentifica y hace circular la obra). Elaboración propia.](media/diagram-hibridacion.svg)
+![Figura 2. Diagrama de hibridación: el caso 1 (IA generativa, el software que crea) frente al caso 2 (NFT, el software que autentifica y hace circular la obra). Elaboración propia.](media/diagram-hibridacion.svg)
 
-![Figura 2. Beeple, *Everydays: The First 5000 Days*, vendida en Christie's en 2021. © Mike Winkelmann (Beeple).](media/beeple-everydays.jpg)
+![Figura 3. Beeple, *Everydays: The First 5000 Days*, vendida en Christie's en 2021. © Mike Winkelmann (Beeple).](media/beeple-everydays.jpg)
 
-![Figura 3. Una salida de *Fidenza*, de Tyler Hobbs, obra algorítmica publicada en Art Blocks. © Tyler Hobbs.](media/fidenza-render.jpg)
+![Figura 4. Una salida de *Fidenza*, de Tyler Hobbs, obra algorítmica publicada en Art Blocks. © Tyler Hobbs.](media/fidenza-render.jpg)
 
-![Figura 4. Identidad visual de Art Blocks (artblocks.io). © Art Blocks.](media/ab-logo.jpg)
+![Figura 5. Identidad visual de Art Blocks (artblocks.io). © Art Blocks.](media/ab-logo.jpg)
 
-> **Licencias de las imágenes.** La licencia CC BY-NC-SA 4.0 del repositorio cubre el texto y la figura 1, que es de elaboración propia. Las figuras 2 a 4 son obras protegidas de sus autores y se reproducen como cita, con fines docentes y de análisis (art. 32 de la Ley de Propiedad Intelectual).
+> **Licencias de las imágenes.** La licencia CC BY-NC-SA 4.0 del repositorio cubre el texto y las figuras 1 y 2, que son de elaboración propia (la figura 1 es una imagen que generé yo con IA). Las figuras 3 a 5 son obras protegidas de sus autores y se reproducen como cita, con fines docentes y de análisis (art. 32 de la Ley de Propiedad Intelectual).
 
 ---
 

@@ -56,25 +56,27 @@ Esta hibridación ya se ha colado en lo cotidiano. Las **miniaturas de YouTube y
 
 ## 3. Caso 2 — NFTs y arte on-chain: el software toma el mando del mercado de arte
 
-*(Extensión objetivo: ~500 palabras. Borrador inicial — revisar y ampliar.)*
+*(~500 palabras. Redactado a partir de las respuestas del autor: notaría, Beeple, Art Blocks y el circo especulativo.)*
 
 ### 3.1 Qué es y por qué es hibridación
 
-Los **NFTs** (tokens no fungibles sobre Ethereum) hibridan tres capas: **arte digital**, **blockchain** (registro determinista de propiedad/provenance) y **mercado** (subastas, galeras, ferias). La obra deja de ser un archivo "más un certificado" y pasa a ser **código + estado**: la autenticidad es un contrato inteligente. En clave manovichiana: *database vs navigation* se aplica al propio arte — el coleccionador "navega" la cadena; la interfaz (OpenSea, Rarible) es en sí una forma cultural.
+Tener un NFT de una imagen es como **tener la escritura notarial con tu nombre y un número de serie que apunta a un cuadro colgado en una galería**, no el cuadro metido dentro del bolsillo: cualquiera puede hacerle una foto al cuadro (descargarse el JPG), pero el registro oficial dice que el certificado de ese original es tuyo. Ahí está la hibridación: es como si un cuadro trajera **una notaría y una caja registradora cosidas en el propio marco** — no es solo el dibujo, ni solo un trozo de código, ni solo un puesto de mercadillo, sino la mezcla de los tres en la misma pieza. El software no solo toma el mando de la *creación* (Caso 1), sino de la **autenticidad, la provenance y el valor**: la obra se convierte en contrato inteligente y el coleccionador "navega" la cadena (el *database vs navigation* de Manovich aplicado al propio arte).
 
-### 3.2 Ejemplos concretos
+### 3.2 Ejemplos: Beeple y el pincel algorítmico
 
-- **"The Everydays: The First 5000 Days" de Beeple** (subastada en 2021 por 69,3 M$ en Christie's): híbrido de *daily collage* (práctica manovichiana del collage digital) + smart contract + mercado de arte contemporáneo.
-- **Art Blocks de Tyler Hobbs** (Fidenza, Azur): *arte generativo determinista renderizado on-chain* — el código ES del artista es la obra; cada token es una "partitura" única. Ejemplo puro de hibridación: **software que crea y autentica a la vez**.
-- **Art Blocks / FakeShore / Sougence** y plataformas como **Art Blocks** o **SuperRare**: mercados donde la galería es un repositorio (analogía perfecta con GitHub: *forks*, *provenance*, *collaboration*).
+Con Beeple y *Everydays* fue cuando el asunto se salió de madre del todo: ver pasar de repente esa locura de los 69 millones en Christie's fue como estar tomando algo contigo y mirar la tele sin creértelo — de pronto todo el mundo, gente que no sabía ni qué era una cartera digital, hablaba de arte en la blockchain. Fue el golpe en la mesa definitivo: "mirad, esto ya no es cosa de cuatro frikis en un foro". Lo que más flipaba, más allá del pelotazo del dinero, era ver cosas como **Art Blocks y *Fidenza***: ahí sí sentías que había chicha de verdad. Recuerdo mirar esas piezas saliendo de un algoritmo y un hash y pensar: **"hostia, aquí el código no es solo el notario, es el pincel"**. Cada tirada tenía su rollo, su carácter, y ver cómo salían combinaciones que nadie había dibujado a mano una por una tenía algo hipnótico. Y luego estaban los **drops y los marketplaces tipo OpenSea o SuperRare**: pan de cada día — refrescar páginas, ver colecciones enteras volando en minutos, gente entrando a saco a ver qué pillaba y qué revender, drops que nacían con un hype descomunal y a las dos semanas parecía que habían pasado diez años. Entre la emoción de ver ideas súper locas y el circo especulativo que se montó alrededor, era imposible apartar la vista.
 
-### 3.3 Nube, crowdsourcing y cultura participativa
+### 3.3 Valor y autenticidad: la entrada y el concierto
 
-El arte on-chain se almacena en **IPFS** (descentralizado) o en servidores del artista: la nube como *lienzo*. La cultura participativa entra por dos vías: (1) los collectors co-crean valor (drops, DAOs, comunidad Discord); (2) el arte generativo abre la puerta a la **edición infinita y la reprogramación** (cada poseedor puede re-renderizar la obra). Manovich lo reconocería: es la versión "de mercado" de la hibridación que describió en *El software toma el mando* — **software que no solo representa, sino que circula, autentica y especula**.
+Si todo son unos y ceros, copiar un archivo es gratis y sale clavado. Lo "original" aquí ya no es que no haya copias, sino que **el recibo dice "este es el primero de la fila y este es su dueño"**. Si a la gente le da igual ese recibo, la palabra "original" se queda en nada. El valor del token y de la obra van de la mano, pero cada uno hace su papel: **el token es la entrada numerada y la obra es el concierto**. Si el concierto es un bodrio, la entrada no vale nada; y si se cae el recinto o nadie quiere esa entrada, da igual lo chulo que sea el cartel.
 
-### 3.4 Reflexión crítica (juicio social/ético)
+### 3.4 Energía: apagar las estufas
 
-¿Qué es "original" cuando todo es código? ¿El valor es del token o de la obra? ¿Y el coste ambiental (PoW → PoS en 2022, The Merge) — una hibridación también ecológica? El NFT es el caso donde la hibridación software↔cultura **tocó al capital**: la primera vez que el "mando" del software se apropió del *precio*.
+Pasar del minado a Proof of Stake fue como **apagar un montón de estufas eléctricas que estaban enchufadas a tope día y noche**: el bajón de consumo de la red es brutal. Eso sí, el ordenador, el móvil, el servidor y el aire acondicionado siguen gastando luz — magia no hay. La hibridación también tiene una dimensión ecológica: el software que toma el mando del mercado, también toma el mando de **su factura de luz**.
+
+### 3.5 Conexión con el Caso 1
+
+Juntos, los dos casos cubren las dos dimensiones que faltaban de la hibridación: **quién crea** (IA) y **cómo circula y se valora** (NFTs). Si Manovich reescribiera hoy su libro, estos serían los capítulos que le faltarían.
 
 ---
 

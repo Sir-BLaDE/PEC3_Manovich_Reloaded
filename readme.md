@@ -94,9 +94,9 @@ Con mis dos casos intento cubrir las dos preguntas que quedan abiertas cuando el
 
 > Siguiendo la guía de la Biblioteca de la UOC *¿Cómo citar la IA en los trabajos?*, declaro el uso de la IA en la selección del tema, en el apoyo a la documentación y en la supervisión de la redacción. Los ejemplos, las metáforas y la argumentación personal son míos.
 
-- OpenCode (2026). *Agente de IA para la redacción y la gestión del repositorio* (modelo Qwen4, a través de Ollama). Usado para: contrastar y seleccionar los casos de hibridación, estructurar el ensayo, redactar a partir de mis respuestas y elaborar el diagrama SVG (figura 1).
+- OpenCode (2026). *Agente de IA para la redacción y la gestión del repositorio* (modelo Qwen4, a través de Ollama). Usado para: contrastar y seleccionar los casos de hibridación, estructurar el ensayo, redactar un primer borrador a partir de mis respuestas y elaborar el diagrama SVG (figura 1).
 - Google (2026). *Gemini (Nano Banana)* [generación de imágenes]. Usado para: intentar generar ilustraciones de los ejemplos del caso 1. Al agotarse la cuota gratuita, se sustituyeron por el diagrama SVG y por reproducciones de obras reales.
-- Anthropic (2026). *Claude* (modelo Claude Opus 5.5) [asistente de IA]. Usado para: revisar el texto final y el mensaje del foro (referencias, erratas y registro).
+- Anthropic (2026). *Claude* (modelo Claude Opus 5.5) [asistente de IA]. Usado para: reescribir la versión final del ensayo y del mensaje del foro a partir del borrador anterior y de mis respuestas (redacción, registro y erratas), corregir y verificar las referencias, ajustar el diagrama y generar el PDF de entrega.
 - Aportación propia: experiencias previas (Dreamcast, salones recreativos, realidad virtual), metáforas (la escritura notarial, la entrada numerada y el concierto, las estufas) y elección final de los casos.
 
 ## 6. Referencias

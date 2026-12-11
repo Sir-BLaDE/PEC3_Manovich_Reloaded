@@ -34,33 +34,54 @@ Los dos casos son bastante distintos entre sí, porque uno trata de cómo se cre
 
 ---
 
-## 2. Caso 1. IA generativa: cuando el software también crea
+## 2. Las gafas de Manovich: de la remediación a la hibridación
 
-### 2.1 Qué es y por qué es un caso de hibridación
+En la PEC2 trabajé con el concepto de remediación de Bolter y Grusin (1999): un medio nuevo incorpora y reformula uno anterior, como hace Fightcade con el salón recreativo. En esta PEC cambio de pregunta. Ya no me interesa tanto qué medio antiguo sobrevive dentro del nuevo, sino qué pasa cuando varios medios comparten el mismo entorno de software.
+
+Para eso Manovich (2013, cap. 3) distingue entre multimedia e hibridación. En la multimedia, varios medios aparecen juntos, pero cada uno conserva su propio lenguaje: un vídeo dentro de una página web sigue siendo un vídeo. En un medio híbrido, en cambio, los lenguajes de medios que antes estaban separados se unen y dan lugar a algo nuevo. El propio Manovich avisa de que el software puede parecer una simple acumulación de medios anteriores, pero que la suma no es el único proceso que explica cómo evoluciona (2013, cap. 3).
+
+Para analizar los dos casos me apoyo en dos ideas concretas del libro:
+
+- **Usar un medio como interfaz de otro.** Es una de las estrategias de hibridación que describe Manovich (2013, cap. 3), con ejemplos como Mappr, que usaba un mapa para recorrer las fotos subidas a Flickr.
+- **El medio como datos y algoritmos.** En el capítulo 4, Manovich propone entender un medio como unas estructuras de datos más los algoritmos que operan sobre ellas (2013, cap. 4).
+
+| | Remediación (PEC2) | Hibridación (PEC3) |
+|---|---|---|
+| Pregunta | ¿Qué medio antiguo sobrevive en el nuevo? | ¿Qué lenguajes se cruzan y qué sale de ese cruce? |
+| Ejemplo | Fightcade remedia el salón recreativo | La IA cruza texto e imagen; *Fidenza* cruza código, imagen y registro de propiedad |
+| Referencia | Bolter y Grusin (1999) | Manovich (2013) |
+
+*Tabla 1. Remediación frente a hibridación. Elaboración propia.*
+
+---
+
+## 3. Caso 1. IA generativa: cuando el software también crea
+
+### 3.1 Qué es y por qué es un caso de hibridación
 
 Midjourney, Stable Diffusion y DALL·E son programas de inteligencia artificial que crean imágenes nuevas a partir de una frase, el *prompt*. No buscan fotos en internet: generan la imagen desde cero. Parten de ruido aleatorio y lo van limpiando paso a paso hasta que sale una imagen que encaja con lo que el modelo ha aprendido de millones de ejemplos. Ahí está la hibridación, porque se juntan dos cosas que antes iban por separado: escribir con palabras y crear imágenes. El *prompt* es a la vez lenguaje humano y una instrucción para la máquina, y el modelo fabrica una escena que no existía. Ni el usuario ni el programa saben cómo va a quedar hasta que aparece en pantalla.
 
-### 2.2 La hibridación de andar por casa: miniaturas y anuncios
+### 3.2 La hibridación de andar por casa: miniaturas y anuncios
 
 Esto ya forma parte del día a día. Muchas miniaturas de YouTube y portadas de pódcast llevan imágenes exageradas: alguien gritando delante de un ordenador en llamas, o un personaje de videojuego en una situación absurda que no existe en el juego. El creador pide la escena por texto y consigue llamar la atención sin montar un decorado ni hacer una sesión de fotos. Pasa lo mismo con los anuncios de Instagram o TikTok de cremas, colchones o cursos, que muestran escenas imposibles (una cama flotando en medio de un bosque nevado) para que dejes de hacer *scroll*. Comparados con las esculturas de datos de Refik Anadol, son usos muy poco sofisticados, pero son los más extendidos. El software se ha convertido en el taller creativo de la cultura cotidiana.
 
-### 2.3 Autoría: el pedido, el plato y la despensa
+### 3.3 Autoría: el pedido, el plato y la despensa
 
 ¿El *prompt* es la obra o solo el encargo? Para mí es el encargo. Es como pedirle algo al camarero: él te trae el plato, y lo que te comes es la imagen. Eso sí, si te trabajas mucho la receta y vas probando hasta afinarla, también hay mérito en cómo has pedido las cosas. La autoría queda repartida. Tú pones la idea y el capricho, el modelo se inventa los detalles que no le has dicho, y las imágenes con las que se entrenó son la despensa de la que sale todo. Decir que la obra es de uno solo se queda corto. Manovich vería aquí una fase nueva de la hibridación: el software ya no solo pone las herramientas, también toma parte de las decisiones creativas.
 
-### 2.4 ¿Vanguardia o uso cotidiano?
+### 3.4 ¿Vanguardia o uso cotidiano?
 
 Es algo totalmente cotidiano: lo ves en la carta de un bar, en un vídeo de TikTok o en la portada de un libro raro de Amazon. Lo interesante ya no es usar la herramienta, sino conseguir algo que no sea más de lo mismo. Es justo lo que le falta a *El software toma el mando*: la interfaz como autoría compartida y la nube como taller. Los modelos con pesos abiertos, como Stable Diffusion, cumplen un papel parecido al de Linux o GitHub en la cultura participativa.
 
 ---
 
-## 3. Caso 2. NFT y arte *on-chain*: el software toma el mando del mercado del arte
+## 4. Caso 2. NFT y arte *on-chain*: el software toma el mando del mercado del arte
 
-### 3.1 Qué es y por qué es un caso de hibridación
+### 4.1 Qué es y por qué es un caso de hibridación
 
 Tener el NFT de una imagen es como tener la escritura notarial, con tu nombre y un número de serie, de un cuadro colgado en una galería. No te llevas el cuadro a casa: cualquiera puede hacerle una foto (descargarse el JPG), pero el registro dice que el certificado de ese original es tuyo. La hibridación está en que es como si el cuadro llevara una notaría y una caja registradora cosidas al marco. En el caso 1 el software se encarga de crear; aquí se encarga de la autenticidad, la procedencia y el valor. La obra queda ligada a un contrato inteligente y cualquiera puede consultar en la cadena de bloques quién la ha tenido. Es la lógica de la base de datos de Manovich aplicada a la propia historia de la obra.
 
-### 3.2 Ejemplos: Beeple y el pincel algorítmico
+### 4.2 Ejemplos: Beeple y el pincel algorítmico
 
 Con Beeple y *Everydays: The First 5000 Days* la cosa se desbordó. Cuando Christie's lo vendió por 69,3 millones de dólares en 2021, lo vi en las noticias sin creérmelo. De repente, gente que no sabía lo que era una cartera digital hablaba de arte en la *blockchain*. Fue el momento en que aquello dejó de ser cosa de cuatro frikis en un foro.
 
@@ -68,17 +89,17 @@ Más allá del dinero, lo que de verdad me llamó la atención fue Art Blocks, y
 
 Luego estaban los lanzamientos (*drops*) en OpenSea o SuperRare: colecciones agotadas en minutos, gente que compraba solo para revender y proyectos con mucho *hype* que a las dos semanas parecían viejos. Entre las ideas originales y el circo especulativo, era difícil dejar de mirar.
 
-### 3.3 Valor y autenticidad: la entrada y el concierto
+### 4.3 Valor y autenticidad: la entrada y el concierto
 
 Si todo son unos y ceros, copiar un archivo no cuesta nada y la copia sale idéntica. Aquí lo original ya no es lo que no tiene copias, sino aquello cuyo recibo dice "este es el primero de la fila y este es su dueño". Si a la gente le da igual ese recibo, la palabra *original* pierde el sentido. El valor del token y el de la obra van de la mano, pero cada uno tiene su papel: el token es la entrada numerada y la obra es el concierto. Si el concierto es malo, la entrada no vale nada. Y si cierra el recinto o nadie quiere esa entrada, da igual lo bueno que sea el cartel.
 
-### 3.4 Energía: apagar las estufas
+### 4.4 Energía: apagar las estufas
 
 El paso de Ethereum de la minería al *proof of stake* en 2022 fue como apagar un montón de estufas eléctricas que estaban encendidas a tope día y noche: el consumo de la red cayó en picado. Eso sí, ordenadores, móviles y servidores siguen gastando electricidad. La hibridación también tiene una parte ecológica: cuando el software toma el mando del mercado, también se queda con su factura de la luz.
 
 ---
 
-## 4. Conclusión: ¿cómo escribiría Manovich hoy sus libros?
+## 5. Conclusión: ¿cómo escribiría Manovich hoy sus libros?
 
 Si Manovich reescribiera hoy *El software toma el mando*, creo que añadiría tres cosas:
 
@@ -90,7 +111,7 @@ Con mis dos casos intento cubrir las dos preguntas que quedan abiertas cuando el
 
 ---
 
-## 5. Uso de la IA
+## 6. Uso de la IA
 
 > Siguiendo la guía de la Biblioteca de la UOC *¿Cómo citar la IA en los trabajos?*, declaro el uso de la IA en la selección del tema, en el apoyo a la documentación y en la supervisión de la redacción. Los ejemplos, las metáforas y la argumentación personal son míos.
 
@@ -99,13 +120,14 @@ Con mis dos casos intento cubrir las dos preguntas que quedan abiertas cuando el
 - Anthropic (2026). *Claude* (modelo Claude Opus 5.5) [asistente de IA]. Usado para: reescribir la versión final del ensayo y del mensaje del foro a partir del borrador anterior y de mis respuestas (redacción, registro y erratas), corregir y verificar las referencias, ajustar el diagrama y generar el PDF de entrega.
 - Aportación propia: experiencias previas (Dreamcast, salones recreativos, realidad virtual), metáforas (la escritura notarial, la entrada numerada y el concierto, las estufas) y elección final de los casos.
 
-## 6. Referencias
+## 7. Referencias
 
 - Biblioteca de la UOC (2023). *¿Cómo citar la IA en los trabajos?* http://hdl.handle.net/10609/148823
+- Bolter, J. D. y Grusin, R. (1999). *Remediation: Understanding new media*. Cambridge (MA): MIT Press.
 - Crawford, K. (2021). *Atlas of AI*. New Haven: Yale University Press. (Lectura complementaria).
 - Hobbs, T. (2021). *Fidenza* [serie de arte generativo]. Art Blocks. https://www.artblocks.io/project/78
 - Manovich, L. (2005). *El lenguaje de los nuevos medios de comunicación: la imagen en la era digital*. Barcelona: Paidós. (Obra original publicada en 2001).
-- Manovich, L. (2013). *El software toma el mando*. Barcelona: Editorial UOC.
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Barcelona: Editorial UOC.
 - Manovich, L. (2018). *AI Aesthetics*. Moscú: Strelka Press.
 - Manovich, L. y Arielli, E. (2021-2024). *Artificial Aesthetics: Generative AI, Art and Visual Media*. http://manovich.net
 - Torvalds, L. (1992). *LINUX's History*. https://www.cs.cmu.edu/~awb/linux.history.html
@@ -114,7 +136,7 @@ Con mis dos casos intento cubrir las dos preguntas que quedan abiertas cuando el
 
 ---
 
-## 7. Recursos multimedia (carpeta `media/`)
+## 8. Recursos multimedia (carpeta `media/`)
 
 ![Figura 1. Diagrama de hibridación: el caso 1 (IA generativa, el software que crea) frente al caso 2 (NFT, el software que autentifica y hace circular la obra). Elaboración propia.](media/diagram-hibridacion.svg)
 

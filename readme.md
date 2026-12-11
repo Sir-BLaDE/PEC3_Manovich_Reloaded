@@ -34,25 +34,23 @@ Ambos casos son **diferentes entre sí** (creación ↔ circulación), cumplen l
 
 ## 2. Caso 1 — IA generativa: cuando el software no solo manda, sino que crea
 
-*(Extensión objetivo: ~500 palabras. Borrador inicial — revisar y ampliar con tu experiencia personal, que la rúbrica valora.)*
+*(~500 palabras. Redactado a partir de las respuestas del autor: qué es, por qué es hibridación, ejemplos cotidianos y autoría distribuida.)*
 
 ### 2.1 Qué es y por qué es hibridación
 
-Las herramientas de **texto-a-imagen** (Midjourney, Stable Diffusion, DALL·E) y de **texto-a-vídeo** (Sora, Veo) hibridan dos capas que Manovich mantenía separadas: por un lado el *software de producción cultural* (la cámara, el montaje), por otro el *software de ejecución*. Aquí el modelo de difusión **es a la vez medio y proceso creativo**: un artefacto de software (pesos entrenados en la nube) que produce imágenes, vídeos y audio con lógica estética propia. En términos de *Software Takes Command*: la interfaz (el *prompt*) se ha convertido en **artefacto cultural y nuevo lenguaje de creación** — texto + cálculo — híbrido del lenguaje natural y del código.
+Midjourney, Stable Diffusion o DALL·E son programas de inteligencia artificial que **crean imágenes nuevas a partir de una frase dada** (el prompt). No buscan fotos en internet: **las inventan píxel a píxel desde cero**, reconstruyendo ruido aleatorio según lo que han aprendido de millones de imágenes. Aquí está el núcleo de la hibridación: se mezclan cosas que antes iban por separado, **lo que se escribe con palabras y la creación visual**. El prompt es a la vez lenguaje humano y código; el modelo es software que fabrica una escena sin tenerla de antemano — ni el usuario ni la máquina sabían cómo iba a quedar hasta que el algoritmo la resolvió.
 
-### 2.2 Ejemplos concretos y espacios de vanguardia
+### 2.2 La hibridación de andar por casa: miniaturas y anuncios
 
-- **Refik Anadol** y sus esculturas de datos con IA (Guggenheim, "Melting Zen") — hibridación de datos urbanos + modelo generativo.
-- **Midjourney** como comunidad: su Discord funciona como *taller colaborativo* donde miles de usuarios iteran prompts; los resultados se publican y se viralizan (estética "Midjourney" reconocible, comentada en Xataka y en galerías Awwwards).
-- **ObRA / AI Artist** y el arte de IA en subastas y bienales (ArtFutura, transiciones del "uncanny valley" a lo "post-internet").
+Esta hibridación ya se ha colado en lo cotidiano. Las **miniaturas de YouTube y las portadas de podcasts** llevan dibujos hiperexpresivos: alguien gritando delante de un ordenador en llamas, o un personaje de videojuego en una situación absurda que no existe en el juego real. El creador pide la escena por texto para llamar la atención **sin montar un decorado ni hacer una sesión de fotos**. Y los **anuncios de Instagram o TikTok**: cremas, colchones o cursos con escenas exageradas o imposibles (una cama flotando en medio de un bosque nevado) hechas para que frenes el dedo al hacer scroll. Frente a las esculturas de datos de Refik Anadol (Guggenheim), estos son híbridos "low-tech", pero son los más extendidos: el software se ha convertido en taller creativo de la cultura cotidiana.
 
-### 2.3 Nube, crowdsourcing y autoría
+### 2.3 Autoría: la orden, el plato y la despensa
 
-La difusión se ejecuta **en la nube**: el "taller" de arte es un servicio (SaaS) y el modelo es un bien común híbrido (pesos abiertos de Stable Diffusion ≈ el papel de Linux/GitHub para la cultura). Aquí la hibridación es más profunda que en 2013: la **autoría se reparte** entre modelo, dataset (curado por humanos), prompt (especificación del usuario) y selección del resultado. Manovich hablaría de **"interfaces de IA como forma cultural"** y de una nueva fase de la hibridación: *software que no solo da mando, sino que toma la mano del artista*.
+¿Es el prompt la obra o solo la orden? **Es la orden**: tú le dices al camarero qué quieres y él te trae el plato, pero lo que te comes es la imagen. Eso sí, si te curras mucho la receta y vas probando hasta afinarla, ahí sí hay mérito en cómo has pedido las cosas. La autoría está **repartida**: tú pones la idea y el capricho, el modelo se inventa los detalles que tú no dijiste, y las miles de fotos con las que se entrenó son la despensa de donde sale todo. Decir que es solo de uno es quedarse corto. Manovich reconocería aquí una fase nueva de la hibridación: *software que no solo da mando, sino que toma la mano del artista*.
 
-### 2.4 Reflexión crítica (juicio social/ético)
+### 2.4 ¿Vanguardia o de andar por casa?
 
-¿Es el prompt una "obra"? ¿El modelo "rememora" el dataset (híbrido de collage y animación, en términos de Manovich)? ¿Qué pasa con la noción de *vanguardia* cuando la máquina produce a coste marginal cero? Este caso cierra el círculo abierto por *Software Takes Command*: la hibridación ya no es solo *medio ↔ código*, sino **creatividad humana ↔ algoritmo entrenado con la cultura humana misma**.
+**Totalmente de andar por casa**: lo ves en un bar, en un vídeo de TikTok o en la portada de un libro raro en Amazon. La gracia o la novedad ya no está en usar la herramienta, sino en **hacer algo que no sea el típico churro de siempre**. Si Manovich reescribiera hoy su libro, tendría que añadir un capítulo de "IA generativa": la interfaz como autoría distribuida y la nube como taller nuevo (los pesos abiertos de Stable Diffusion ≈ el papel de Linux/GitHub para la cultura).
 
 ---
 

@@ -1,0 +1,9 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+
+# Tipos de archivo temporales
+*.tmp
+*.bak
+*~

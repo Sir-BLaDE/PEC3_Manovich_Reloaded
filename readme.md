@@ -135,9 +135,9 @@ Mis dos casos (creación IA + mercado NFT) cubren las dos dimensiones que faltab
 
 ## 8. Checklist de entrega
 
-- [ ] Mensaje en el FORO de elección de casos (primeros 15 días).
-- [ ] Repo `PEC3_Manovich_Reloaded` público en GitHub con `readme.md` (MarkDown).
-- [ ] ~500 palabras por caso, estilo narrativo con principios de software.
-- [ ] Licencia CC + citación explícita del uso de IA + referencias.
-- [ ] PDF final con datos de identificación + descriptor de los dos casos + URL del repo.
+- [ ] Mensaje en el FORO de elección de casos (primeros 15 días) — texto preparado en `foro-eleccion.md`, pendiente de publicar en el aula.
+- [ ] Repo `PEC3_Manovich_Reloaded` público en GitHub con `readme.md` (MarkDown) — 7 commits locales listos, pendiente de push.
+- [x] ~500 palabras por caso, estilo narrativo con principios de software.
+- [x] Licencia CC + citación explícita del uso de IA + referencias.
+- [x] PDF final con datos de identificación + descriptor de los dos casos + URL del repo — `PEC3_entrega.pdf` (8 páginas).
 - [ ] Publicar el enlace en el espacio DEBATE para comments/valoración.
